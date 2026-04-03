@@ -1,12 +1,8 @@
 # SE24-methods-sorter
 Sort methods in Class Builder alphabetically
 
-```markdown
-# SE24-Method-Sorter
-**Force-alphabetize them damn methods in SE24 so you ain’t scrollin’ like a tweak-head lookin’ for one lil’ func.**
-
 Drop this single-file enhancement in your SAP dev box, activate, and every time you open a class in SE24 the methods list is auto-sorted A→Z.  
-No more eagle-eye huntin’ through 200+ methods just to find `get_business_partner_status_nigga`.  
+No more eagle-eye huntin’ through 200+ methods just to find `get_business_partner_status`.  
 Works on any NetWeaver 7.4+; no transport needed if you wrap it in the SY-UNAME gate.
 
 ---
@@ -14,7 +10,7 @@ Works on any NetWeaver 7.4+; no transport needed if you wrap it in the SY-UNAME 
 ## 🔫 TL;DR
 1. Paste the code below into an **implicit enhancement point** at the very top of `FORM pbo_fill_mc_0253` inside `LSEODF25`.  
 2. Activate.  
-3. Spark a blunt—methods now roll alphabetically.
+3. Blunt—methods now roll alphabetically.
 
 ---
 
