@@ -10,7 +10,7 @@ Works on any NetWeaver 7.4+; no transport needed if you wrap it in the SY-UNAME 
 ## 🔫 TL;DR
 1. Paste the code below into an **implicit enhancement point** at the very top of `FORM pbo_fill_mc_0253` inside `LSEODF25`.  
 2. Activate.  
-3. Blunt—methods now roll alphabetically.
+3. Methods now roll alphabetically.
 
 ---
 
